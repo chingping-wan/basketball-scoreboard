@@ -1,0 +1,104 @@
+/* ---------- Reset & Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Cursed Timer ULiL', sans-serif;
+  background: #e2e2e2; /* light gray like the design board */
+  display: grid;
+  place-items: center;
+}
+
+/* ---------- App container ---------- */
+.app { padding: 28px; }
+
+/* ---------- Scoreboard ---------- */
+.scoreboard {
+  width: 520px;
+  background: #1f2340; /* deep navy */
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  padding: 28px 34px;
+  border: 5px solid white; 
+  box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+}
+
+/* Panels */
+.panel {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  align-items: start;
+  justify-items: center;
+  gap: 14px;
+  padding-bottom: 0px; 
+}
+
+/* Headings */
+.label {
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 40px;
+}
+
+/* Digital display window */
+.display {
+  width: 150px;
+  height: 96px;
+  background: #0f1021; /* nearly black */
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: #ff6b81; /* pink-red digits */
+  font-family: 'Cursed Timer ULiL', monospace;
+  font-size: 78px;
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(255, 105, 120, 0.65);
+  border: 3px solid transparent;
+}
+
+.display.leader {
+  border-color: #22c55e;              /* green border */
+  box-shadow: 0 0 0 4px rgba(34,197,94,0.18); /* subtle glow */
+}
+
+/* Controls row */
+.controls { display: flex; gap: 10px; }
+
+/* Buttons styled as small dark chips */
+.btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid white;
+  background: #151936;
+  color: #c7cbe8;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.15s ease, background 0.15s ease;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02), 0 2px 0 rgba(0,0,0,0.35);
+}
+
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid #7da2ff; outline-offset: 2px; }
+.btn:hover { background: #1b1f45; }
+
+.footer-actions {
+  grid-column: 1 / span 2;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.btn-wide { 
+  height: 36px;
+  width: 150px;
+  font-size: 15px;
+  border-radius: 8px;
+  margin-left: auto;
+  margin-right: auto; 
+  margin-top: 0px;
+   
+   
+}
